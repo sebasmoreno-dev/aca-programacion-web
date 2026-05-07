@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de productos ecológicos y saludables de VerdeMente Market.">
+  <title>VerdeMente Market | Productos</title>
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body data-page="productos">
+  <div data-component="header"></div>
+
+  <main>
+    <section class="page-hero page-hero--products">
+      <div class="page-hero__content container">
+        <p class="eyebrow">Catálogo</p>
+        <h1>Productos con información clara para elegir bien</h1>
+        <p>Una vista de catálogo con filtros por categoría, pensada para evidenciar interacción con JavaScript.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar" aria-label="Filtros de productos">
+          <button class="filter-button is-active" type="button" data-filter="todos">Todos</button>
+          <button class="filter-button" type="button" data-filter="alimentos">Alimentos</button>
+          <button class="filter-button" type="button" data-filter="hogar">Hogar</button>
+          <button class="filter-button" type="button" data-filter="cuidado">Cuidado</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="alimentos">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Ensalada fresca con vegetales">
+            <div class="product-card__body">
+              <p class="product-card__tag">Alimentos</p>
+              <h2>Canasta verde</h2>
+              <p>Frutas y verduras seleccionadas de productores locales.</p>
+              <span>$45.000 COP</span>
+            </div>
+          </article>
+          <article class="product-card" data-category="hogar">
+            <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=700&q=80" alt="Productos de limpieza ecológicos">
+            <div class="product-card__body">
+              <p class="product-card__tag">Hogar</p>
+              <h2>Limpieza biodegradable</h2>
+              <p>Jabón multiusos y detergente con ingredientes de bajo impacto.</p>
+              <span>$32.000 COP</span>
+            </div>
+          </article>
+          <article class="product-card" data-category="cuidado">
+            <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=80" alt="Productos de cuidado personal natural">
+            <div class="product-card__body">
+              <p class="product-card__tag">Cuidado</p>
+              <h2>Cuidado natural</h2>
+              <p>Jabón artesanal, shampoo sólido y crema humectante natural.</p>
+              <span>$38.000 COP</span>
+            </div>
+          </article>
+          <article class="product-card" data-category="hogar">
+            <img src="https://images.unsplash.com/photo-1605600659873-d808a13e4d2a?auto=format&fit=crop&w=700&q=80" alt="Bolsas reutilizables de tela">
+            <div class="product-card__body">
+              <p class="product-card__tag">Hogar</p>
+              <h2>Set reutilizable</h2>
+              <p>Bolsas de tela, cubiertos portátiles y pitillo metálico.</p>
+              <span>$28.000 COP</span>
+            </div>
+          </article>
+          <article class="product-card" data-category="alimentos">
+            <img src="https://images.unsplash.com/photo-1615485500704-8e990f9900f7?auto=format&fit=crop&w=700&q=80" alt="Frascos con granos y semillas">
+            <div class="product-card__body">
+              <p class="product-card__tag">Alimentos</p>
+              <h2>Despensa natural</h2>
+              <p>Granos, semillas y frutos secos empacados en formatos retornables.</p>
+              <span>$52.000 COP</span>
+            </div>
+          </article>
+          <article class="product-card" data-category="cuidado">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=700&q=80" alt="Cepillos de bambú">
+            <div class="product-card__body">
+              <p class="product-card__tag">Cuidado</p>
+              <h2>Higiene consciente</h2>
+              <p>Cepillos de bambú, seda dental ecológica y pasta natural.</p>
+              <span>$24.000 COP</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-component="footer"></div>
+  <script type="module" src="../scripts/main.js"></script>
+</body>
+</html>
